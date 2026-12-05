@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file    document.php
+ * @file    Document.php
  *
  * @author    Frank Hellenkamp [jonas@depage.net]
  */
