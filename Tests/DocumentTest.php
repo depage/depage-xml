@@ -3,7 +3,7 @@
 use PHPUnit\Framework\TestCase;
 
 /**
- * General tests for the boolean input element.
+ * General tests for the document class.
  **/
 class DocumentTest extends TestCase
 {
