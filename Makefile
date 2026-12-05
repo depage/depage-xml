@@ -1,9 +1,14 @@
+RM = rm -rf
 
-test: vendor/bin/phpunit Tests/*.php
-	vendor/bin/phpunit Tests/
+all: test
+
+test: vendor/bin/phpunit
+	vendor/bin/phpunit --configuration Tests/PhpUnit.xml Tests/
 
 vendor/bin/phpunit: composer.json
 	composer install
 
 clean:
-	rm -rf vendor/
+	$(RM) vendor .phpunit.cache
+
+.PHONY: all test clean
